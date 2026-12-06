@@ -17,7 +17,7 @@ const texts = [
 
 const socialLinks = [
   {
-    href: "https://github.com/Mezba-Morsalin",
+    href: "https://github.com/mezba-codes",
     label: "GitHub",
     icon: <FaGithub className="text-lg" />,
   },

@@ -23,7 +23,7 @@ const menus = [
 const socials = [
   {
     icon: FaGithub,
-    href: "https://github.com/Mezba-Morsalin",
+    href: "https://github.com/mezba-codes",
     label: "GitHub",
   },
   {

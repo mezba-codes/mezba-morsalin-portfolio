@@ -30,7 +30,7 @@ const projects = [
       "Better Auth",
       "Stripe",
     ],
-    github: "https://github.com/Mezba-Morsalin/Medicare-client",
+    github: "https://github.com/mezba-codes/Medicare-client",
     live: "https://medicare-connect-swart.vercel.app",
   },
   {
@@ -45,7 +45,7 @@ const projects = [
       "Express.js",
       "MongoDB",
     ],
-    github: "https://github.com/Mezba-Morsalin/Study-Nook",
+    github: "https://github.com/mezba-codes/Study-Nook",
     live: "https://study-nook-sigma.vercel.app",
   },
   {
@@ -59,7 +59,7 @@ const projects = [
       "JavaScript",
       "MongoDB",
     ],
-    github: "https://github.com/Mezba-Morsalin/Assignment-08-Sun-Cart",
+    github: "https://github.com/mezba-codes/Assignment-08-Sun-Cart",
     live: "https://sun-cart-red.vercel.app",
   },
 ];
